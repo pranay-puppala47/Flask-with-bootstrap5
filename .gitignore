@@ -1,0 +1,4 @@
+.idea/
+.venv/
+*db
+app.config['SECRET_KEY']="pranaypuppala"
